@@ -36,5 +36,10 @@ A simple console-based Tic-Tac-Toe game developed using the C programming langua
 4. The first player to make a line of three marks horizontally, vertically or diagonally wins.
 5. If all nine cells are filled and nobody wins, the result is a draw.
 6. Choose `y` to play again or `n` to exit.
+## Contributors
+
+1. Uday Pratap (26CSU220)
+2. Kapil (26CSU274)
+
 
 
